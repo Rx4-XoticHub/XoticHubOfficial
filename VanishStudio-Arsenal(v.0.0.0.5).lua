@@ -1,5 +1,5 @@
 local library = loadstring(game:HttpGet("https://raw.githubusercontent.com/GreenDeno/Venyx-UI-Library/main/source.lua"))()
-local venyx = library.new("Spectra Hub (Atoms) | Arsenal", 5013109572)
+local venyx = library.new("Vanish Studio (v.0.0.0.5)| Arsenal", 5013109572)
 
 local page = venyx:addPage("Main", 5012544693)
 local cool1 = page:addSection("HitBox Expander")
@@ -1005,11 +1005,15 @@ end, function()
 print("Changed Keybind")
 end)
 
-cool3:addButton("OWNER: @z3zmm", function()
+cool3:addButton("Credits To All: Vanish Studio", function()
+print("CreditsToVanishStudio")
+end)
+
+cool3:addButton("OWNER: Vanish Studio", function()
 print("OwnerOfTheCommunity")
 end)
 
-cool3:addButton("Main Dev: @Atoms.xyz", function()
+cool3:addButton("Dev: @atoms_unbreakable, @gregory909, function()
 print("OwnerOfTheScripts")
 end)
 
