@@ -13,12 +13,12 @@ local utility = {}
 
 -- themes
 local themes = {
-    Background = Color3.fromRGB(7, 12, 24),
-    Glow = Color3.fromRGB(35, 125, 255),
-    Accent = Color3.fromRGB(13, 24, 43),
-    LightContrast = Color3.fromRGB(24, 42, 68),
-    DarkContrast = Color3.fromRGB(10, 17, 31),
-    TextColor = Color3.fromRGB(230, 240, 255)
+    Background = Color3.fromRGB(10, 13, 21),
+    Glow = Color3.fromRGB(0, 174, 255),
+    Accent = Color3.fromRGB(19, 31, 48),
+    LightContrast = Color3.fromRGB(39, 53, 70),
+    DarkContrast = Color3.fromRGB(17, 23, 34),
+    TextColor = Color3.fromRGB(235, 243, 250)
 }
 
 do
