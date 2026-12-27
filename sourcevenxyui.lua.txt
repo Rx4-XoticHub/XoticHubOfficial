@@ -10,6 +10,7 @@ local tweeninfo = TweenInfo.new
 
 -- additional
 local utility = {}
+local objects = {}
 
 -- themes
 local themes = {
@@ -25,22 +26,19 @@ do
 	function utility:Create(instance, properties, children)
 		local object = Instance.new(instance)
 		
-		for i, v in pairs(properties or {}) do
-			object[i] = v
-			
-			if typeof(v) == "Color3" then -- save for theme changer later
-				local theme = utility:Find(themes, v)
-				
-				if theme then
-					objects[theme] = objects[theme] or {}
-					objects[theme][i] = objects[theme][i] or setmetatable({}, {_mode = "k"})
-					
-					table.insert(objects[theme][i], object)
-				end
-			end
-		end
+for i, v in pairs(properties or {}) do
+    object[i] = v
+
+    local theme = utility:Find(themes, v)
+
+    if theme then
+        objects[theme] = objects[theme] or {}
+        objects[theme][i] = objects[theme][i] or setmetatable({}, {__mode = "v"})
 		
-		for i, module in pairs(children or {}) do
+        table.insert(objects[theme][i], object)
+    end
+end		
+    	for i, module in pairs(children or {}) do
 			module.Parent = object
 		end
 		
